@@ -9,3 +9,12 @@ Op maandag 25 september begon weer een nieuwe sprint voor de studenten. Ze moest
 
 ### Maandag 2 oktober
 Op maandag 2 oktober kregen de eerstejaars studenten les over grid en flexbox. Ik vind dit zelf erg leuk en vond het daarom leuk om ze te helpen bij de opdracht. Een aantal studenten hadden er erg veel moeite mee en vonden het lastig om te beginnen. Door de eerste layout samen te doen heb ik een paar studenten op weg geholpen en viel langzaam het kwartje. 
+
+### Maandag 16 oktober
+Op maandag 16 oktober begon de nieuwe sprint 'All human'. De studenten moesten een accessibility test doen op een website naar keuze en het onderzoek noteren in hun wiki. Ik heb een aantal studenten geholpen door uit te leggen wat de punten waren die ze terugkregen uit de Lighthouse test. Het was een nuttige ochtend. 
+
+### Maandag 23 oktober
+Herfstvakantie 
+
+### Maandag 30 oktober
+Op maandag 30 oktober heeft Charly een leuke schetsworkshop gegeven. De studenten moesten een praatplaat maken over hun ontwikkeling van de afgelopen tijd. Ik vond deze opdracht zelf erg leuk en vond het daarom leuk om te zien welke ideeën de studenten hadden. Een paar studenten wisten gelijk wat ze wilde maken, maar anderen hadden er weer iets meer moeite mee. Uiteindelijk is het met de tijdlijn gelukt om meer ideeën uit de studenten te krijgen. 
