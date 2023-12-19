@@ -13,8 +13,12 @@ Op maandag 2 oktober kregen de eerstejaars studenten les over grid en flexbox. I
 ### Maandag 16 oktober
 Op maandag 16 oktober begon de nieuwe sprint 'All human'. De studenten moesten een accessibility test doen op een website naar keuze en het onderzoek noteren in hun wiki. Ik heb een aantal studenten geholpen door uit te leggen wat de punten waren die ze terugkregen uit de Lighthouse test. Het was een nuttige ochtend. 
 
-### Maandag 23 oktober
-Herfstvakantie 
-
 ### Maandag 30 oktober
 Op maandag 30 oktober heeft Charly een leuke schetsworkshop gegeven. De studenten moesten een praatplaat maken over hun ontwikkeling van de afgelopen tijd. Ik vond deze opdracht zelf erg leuk en vond het daarom leuk om te zien welke ideeën de studenten hadden. Een paar studenten wisten gelijk wat ze wilde maken, maar anderen hadden er weer iets meer moeite mee. Uiteindelijk is het met de tijdlijn gelukt om meer ideeën uit de studenten te krijgen. 
+
+### Maandag 13 november
+Op maandag  13 november kregen de eerstejaars studenten de nieuwe leertaak uitgelegd. Ze moesten aan de slag met een styleguide voor de opdrachtgever. Ze hebben per groepjes van de opdrachtgevers een miro bord ingevuld met overeenkomstige onderdelen op de website; zoals knoppen, kleuren, typografie etc. Dit hebben ze uiteindelijk gepresenteerd aan de squad. 
+
+### Maandag 20 november
+Op maandag  20 november heb ik issues ingeschoten bij het groepje van OBA op hun gemaakte living styleguide.
+<img width="1055" alt="Scherm­afbeelding 2023-12-19 om 14 31 34" src="https://github.com/sannevanseeventer/Teamlead-FDND/assets/112857444/f4ded917-ae8f-4168-8995-e0ef25ba2928">
