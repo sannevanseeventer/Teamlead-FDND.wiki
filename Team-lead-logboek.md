@@ -20,7 +20,16 @@ Op maandag 30 oktober heeft Charly een leuke schetsworkshop gegeven. De studente
 Op maandag  13 november kregen de eerstejaars studenten de nieuwe leertaak uitgelegd. Ze moesten aan de slag met een styleguide voor de opdrachtgever. Ze hebben per groepjes van de opdrachtgevers een miro bord ingevuld met overeenkomstige onderdelen op de website; zoals knoppen, kleuren, typografie etc. Dit hebben ze uiteindelijk gepresenteerd aan de squad. 
 
 ### Maandag 20 november
-Op maandag  20 november heb ik issues ingeschoten bij het groepje van OBA op hun gemaakte living styleguide.
+Op maandag  20 november heb ik issues ingeschoten bij het groepje van OBA op hun gemaakte living styleguide. Via deze [link] (https://github.com/Khdulkadir/look-and-feel-living-styleguide/issues/17) is er meer informatie te zien bij 1 van de ingeschoten issues. Hieronder een afbeelding van de 4 issues die ik heb ingeschoten.
 <br>
 
 <img width="1055" alt="Scherm­afbeelding 2023-12-19 om 14 31 34" src="https://github.com/sannevanseeventer/Teamlead-FDND/assets/112857444/f4ded917-ae8f-4168-8995-e0ef25ba2928">
+
+### Maandag 27 november
+
+### Vrijdag 8 december 
+Op vrijdag 8 december begonnen de eerstejaars en de tweedejaars tegelijk en heb ik bij meerdere eerstejaars studenten issues ingeschoten op de gemaakte interactive website. Hieronder is een afbeelding te zien van de ingeschoten issues bij Seijno. Ik vond het erg leuk om te zien waar de studenten mee bezig zijn geweest en wat ze allemaal al kunnen. Ik ben verbaasd naar de kennis van sommigen. 
+<br>
+
+<img width="1197" alt="Scherm­afbeelding 2023-12-19 om 14 44 25" src="https://github.com/sannevanseeventer/Teamlead-FDND/assets/112857444/40243430-bf6a-454d-bdf8-f5b1bf6012a4">
+
