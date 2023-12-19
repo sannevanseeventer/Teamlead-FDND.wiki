@@ -25,11 +25,11 @@ Op maandag  20 november heb ik issues ingeschoten bij het groepje van OBA op hun
 
 <img width="1055" alt="Scherm­afbeelding 2023-12-19 om 14 31 34" src="https://github.com/sannevanseeventer/Teamlead-FDND/assets/112857444/f4ded917-ae8f-4168-8995-e0ef25ba2928">
 
-### Maandag 27 november
-
 ### Vrijdag 8 december 
 Op vrijdag 8 december begonnen de eerstejaars en de tweedejaars tegelijk en heb ik bij meerdere eerstejaars studenten issues ingeschoten op de gemaakte interactive website. Hieronder is een afbeelding te zien van de ingeschoten issues bij Seijno. Ik vond het erg leuk om te zien waar de studenten mee bezig zijn geweest en wat ze allemaal al kunnen. Ik ben verbaasd naar de kennis van sommigen. 
 <br>
 
 <img width="1197" alt="Scherm­afbeelding 2023-12-19 om 14 44 25" src="https://github.com/sannevanseeventer/Teamlead-FDND/assets/112857444/40243430-bf6a-454d-bdf8-f5b1bf6012a4">
 
+### Vrijdag 15 december
+Op vrijdag 15 december heb ik een user test uitgevoerd bij Jelte, een eerstejaars student. De taak was om een bepaalde collectie van huizen te vinden op zijn gemaakte website en deze dan proberen te delen. In de eerste instantie navigeerde ik naar de verkeerde huizencollectie van Funda, omdat ik blijkbaar niet goed geluisterd had naar de taak. Daarna vond ik precies wat Jelte bedoelde, zonder dat hij tips gaf. Wel heb ik heb een tip meegegeven dat ik de deelknop misschien al eerder op de website zou tonen, het liefst al in de overview pagina. Omdat je misschien ook alle gesorteerde collecties van huizen zou willen delen met je partner. Ik heb geprobeerd om mijn gedachtegang tijdens de test hardop uit te spreken en te vertellen wat ik deed. Uiteindelijk heeft Jelte nog wat laten zien over hoe hij een dropdown effect had toegepast met Javascript. Ik vroeg toen of dit ookal werkte zonder Javascript, maar was mij niet bewust dat de eerstejaars studenten natuurlijk nog niet bekend zijn met Progressive Enhancement. Ik heb hem daarom gecomplimenteerd met zijn werk en het zag er ook nog eens hartstikke goed uit qua design. 
