@@ -1,3 +1,1 @@
-Welcome to the your-tribe-for-life-team-lead wiki!
-
-In deze wiki houd ik bij wat ik heb gedaan bij het helpen van de eerstejaars studenten. 
+In deze wiki houd ik mijn teamlead rol bij en vertel ik per dag wat ik heb gedaan bij het helpen van de eerstejaars studenten. 
