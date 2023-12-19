@@ -21,4 +21,6 @@ Op maandag  13 november kregen de eerstejaars studenten de nieuwe leertaak uitge
 
 ### Maandag 20 november
 Op maandag  20 november heb ik issues ingeschoten bij het groepje van OBA op hun gemaakte living styleguide.
+<br>
+
 <img width="1055" alt="Scherm­afbeelding 2023-12-19 om 14 31 34" src="https://github.com/sannevanseeventer/Teamlead-FDND/assets/112857444/f4ded917-ae8f-4168-8995-e0ef25ba2928">
